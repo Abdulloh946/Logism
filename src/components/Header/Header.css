@@ -1,0 +1,105 @@
+.navbar {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 24px 64px;
+  box-sizing: border-box;
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.navbar-container {
+  max-width: 1152px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.logo-text {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: #19191b;
+  display: flex;
+  align-items: flex-start;
+}
+
+.logo-dot {
+  width: 6px;
+  height: 6px;
+  background-color: #19191b;
+  border-radius: 50%;
+  margin-left: 2px;
+  margin-top: 4px;
+}
+
+/* Navigation Links */
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.nav-link {
+  position: relative;
+  text-decoration: none;
+  padding-bottom: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #696871;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #19191b;
+}
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #5454d4;
+}
+
+/* CTA Button */
+.navbar-btn {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #ff7143;
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 16px 40px;
+  font-size: 15px;
+  font-weight: 700;
+  transition: background-color 0.2s ease;
+}
+
+.navbar-btn:hover {
+  background-color: #e55f34;
+}
+
+/* Mobil ekranlar uchun */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 20px 24px;
+  }
+
+  .navbar-links {
+    display: none;
+  }
+
+  .navbar-btn {
+    padding: 12px 24px;
+  }
+}

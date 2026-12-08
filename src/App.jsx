@@ -1,8 +1,14 @@
 import React from 'react'
+import Header from './components/Header/Header'
+import Navbar from './components/navbar/navbar'
 
 const App = () => {
   return (
-    <div></div>
+    <div>
+      <Header/>
+      <Navbar/>
+    
+    </div>
   )
 }
 
